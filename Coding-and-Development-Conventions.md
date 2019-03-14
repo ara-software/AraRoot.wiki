@@ -2,7 +2,7 @@
 
 ## Coding Conventions
 
-Indentation is done by using __four spaces__. This is more portable between IDE's and renders more consistently on common full screen editors like vim and emacs.
+Indentation is done __four spaces__. This is more portable between IDE's and renders more consistently on common full screen editors like vim and emacs.
 
 ## Development Conventions
 
