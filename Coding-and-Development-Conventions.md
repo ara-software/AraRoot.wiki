@@ -8,11 +8,11 @@ Spaces are portable between IDE's and render consistently on full screen editors
 
 ## Development Conventions
 
-Minor changes to the code base are welcome as direct commits.
-
-The addition of new features or resolution of major bugs are best handled with branches followed by pull requests.
-
-Feature and bug branches should ideally be short-lived and deleted when complete. Core development happens in the master. Releases are tagged from the master.
+Concerning the workflow, keep it simple.
+* Minor changes to the code base are welcome as direct commits to the master.
+* The addition of new features or resolution of major bugs are best handled with branches followed by pull requests.
+* Feature and bug branches should be short-lived and deleted when complete.
+* Releases are tags of the master.
 
 ### Branches
 
