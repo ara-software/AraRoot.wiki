@@ -4,7 +4,7 @@
 
 __Indentation is done using four spaces__.
 
-Spaces are portable between IDE's and render consistently on full screen editors like vim and emacs. Four is chosen to sufficiently large to emphasize loops and conditional statements, but small enough to fit on most screens.
+Spaces are portable between IDE's and render consistently on full screen editors like vim and emacs. Four is sufficiently large to emphasize loops and conditional statements (two is too small), but small enough to fit on most screens (eight is too large).
 
 ## Development Conventions
 
