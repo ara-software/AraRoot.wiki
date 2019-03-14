@@ -6,6 +6,16 @@ __Indentation is done using four spaces__.
 
 Spaces are portable between IDE's and render consistently on full screen editors like vim and emacs. Four is sufficiently large to emphasize loops and conditional statements (two is too small), but small enough to fit on most screens (eight is too large).
 
+__No bald pointers__
+
+`int a=0` is just so much better behaved.
+
+__ANSI Standard C++ Only__
+
+Usage of the ANSI C++ standard helps to preserve backwards compatibility with older compilers.
+
+Avoid auto pointers if you can. They are nice, but really only work in >=C++11, and that is not standard in physics yet (unfortunately).
+
 ## Development Conventions
 
 Concerning the workflow, keep it simple.
